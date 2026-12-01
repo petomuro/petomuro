@@ -4,7 +4,7 @@ iOS developer from Slovakia, building apps with **Swift** and **SwiftUI**.
 
 - 📱 Working on native iOS apps with SwiftUI, SwiftData and Swift Concurrency
 - 🧩 Sharing small reusable SwiftUI components
-- 🌐 [murin-peter.online](https://murin-peter.online/)
+- 🌐 [petomuro.github.io](https://petomuro.github.io)
 
 #### SwiftUI packages
 
